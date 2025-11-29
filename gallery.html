@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gallery — Tigray Tours</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="index.html">Tigray Tours</a>
+        <nav>
+          <ul class="nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="tours.html">Tours</a></li>
+            <li><a class="active" href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container gallery-page">
+      <header class="gallery-header">
+        <div>
+          <h1 class="gallery-title">Photo Gallery — Discover Tigray</h1>
+          <p class="gallery-sub">A curated selection of landscapes, ancient sites and everyday moments — click a photo to view details or book a tour.</p>
+        </div>
+        <div>
+          <a class="btn" href="tours.html">View Tours</a>
+        </div>
+      </header>
+
+      <div class="gallery-grid">
+        <figure>
+          <img src="assets/abreha atsbeha.webp" alt="Abreha & Atsbeha" />
+        </figure>
+
+        <figure>
+          <img src="assets/gerealta.jpg" alt="Gere'alta cliffs and churches" />
+        </figure>
+
+        <figure>
+          <img src="assets/obelisk-kingdom-Aksum-Ethiopian-name-city.webp" alt="Aksum obelisk" />
+        </figure>
+
+        <figure>
+          <img src="assets/yeha.jpg" alt="Yeha temple" />
+        </figure>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">Tigray Tours — © <span id="year4"></span></div>
+    </footer>
+
+    <script>document.getElementById('year4').textContent = new Date().getFullYear();</script>
+  </body>
+</html>

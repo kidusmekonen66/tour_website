@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact — Tigray Tours</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <a class="brand" href="index.html">Tigray Tours</a>
+        <nav>
+          <ul class="nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="tours.html">Tours</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a class="active" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container contact-page">
+      <h1>Get in Touch</h1>
+      <p>Use the form below to reach our team about bookings, custom itineraries or general questions. We'll usually reply within 24–48 hours.</p>
+
+      <div class="contact-grid">
+        <form class="contact-form" action="#" method="POST" novalidate>
+          <div class="form-row">
+            <label>Name
+              <input class="input-focus" type="text" name="name" placeholder="Your full name" required />
+            </label>
+
+            <label>Email
+              <input class="input-focus" type="email" name="email" placeholder="you@example.com" required />
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>Phone
+              <input class="input-focus" type="tel" name="phone" placeholder="+251 9xx xxx xxxx" />
+            </label>
+
+            <label>Tour of interest
+              <select class="input-focus" name="tour">
+                <option value="">— select a tour —</option>
+                <option>Abreha & Atsbeha Churches (2–3 days)</option>
+                <option>Gere'alta Highlands (4 days)</option>
+                <option>Aksum & the Obelisk (1–2 days)</option>
+                <option>Yeha — Ancient Temple (1 day)</option>
+              </select>
+            </label>
+          </div>
+
+          <label>Message
+            <textarea class="input-focus" name="message" rows="6" placeholder="Tell us your dates, group size and any requests" required></textarea>
+          </label>
+
+          <label style="font-size:.86rem;color:var(--muted)"><input type="checkbox" name="subscribe" /> Sign me up for email updates (optional)</label>
+
+          <button class="btn" type="submit">Send Request</button>
+        </form>
+
+        <aside class="contact-aside">
+          <div class="contact-info">
+            <h3>Contact Info</h3>
+            <p><strong>Email:</strong> tigraytour@gmail.com</p>
+            <p><strong>Phone:</strong> +251 933051187</p>
+            <div class="contact-meta">
+              <p><strong>Office hours:</strong> Mon–Sat, 09:00–18:00</p>
+              <p><strong>Response time:</strong> Usually within 24–48 hours</p>
+            </div>
+            <hr style="border:none;border-top:1px solid rgba(0,0,0,.06);margin:1rem 0" />
+            <h3>Popular Tours</h3>
+            <p style="margin:.25rem 0">Abreha & Atsbeha, Gere'alta Highlands, Aksum & Yeha — choose a tour above and we'll follow up with availability.</p>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">Tigray Tours — © <span id="year5"></span></div>
+    </footer>
+
+    <script>document.getElementById('year5').textContent = new Date().getFullYear();</script>
+  </body>
+</html>
